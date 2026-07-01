@@ -1,0 +1,9 @@
+{
+  "name": "Remix: SafetyGuard - Gestión de Actos y Condiciones Inseguras",
+  "description": "Una aplicación profesional para el registro, análisis y seguimiento de actos y condiciones inseguras en entornos industriales, con análisis de IA y estadísticas avanzadas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
